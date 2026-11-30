@@ -7,8 +7,7 @@ A proposal for ECMAScript bitwise counting operations beyond [`Math.clz32`](http
 [The TC39 Process](https://tc39.es/process-document/)
 
 **Stage**: 0  \
-**Champions:** Richard Gibson ([@gibson042](https://github.com/gibson042))  \
-**Authors:** J. S. Choi ([@js-choi](https://github.com/js-choi))
+**Champions:** Richard Gibson ([@gibson042](https://github.com/gibson042)), J. S. Choi ([@js-choi](https://github.com/js-choi))
 
 ## Rationale
 
